@@ -1,9 +1,9 @@
 # AI Code Review Bot
 
 [![npm version](https://img.shields.io/npm/v/ai-code-review-bot.svg)](https://www.npmjs.com/package/ai-code-review-bot)
-[![CI](https://github.com/joonhe/ai-code-review-bot/actions/workflows/test.yml/badge.svg)](https://github.com/joonhe/ai-code-review-bot/actions/workflows/test.yml)
+[![CI](https://github.com/joonhe-dev/ai-code-review-bot/actions/workflows/test.yml/badge.svg)](https://github.com/joonhe-dev/ai-code-review-bot/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Docker](https://img.shields.io/docker/v/joonhe/ai-code-review-bot?label=docker)](https://github.com/joonhe/ai-code-review-bot/pkgs/container/ai-code-review-bot)
+[![Docker](https://img.shields.io/docker/v/ghcr.io/joonhe-dev/ai-code-review-bot?label=docker)](https://github.com/joonhe-dev/ai-code-review-bot/pkgs/container/ai-code-review-bot)
 
 Webhook-driven AI code review bot with a pluggable rule engine and multi-LLM support.
 
@@ -47,7 +47,7 @@ docker compose up -d
 ### Manual
 
 ```bash
-git clone https://github.com/joonhe/ai-code-review-bot.git
+git clone https://github.com/joonhe-dev/ai-code-review-bot.git
 cd ai-code-review-bot
 npm ci
 npm run build
