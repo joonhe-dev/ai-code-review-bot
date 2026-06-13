@@ -1,0 +1,27 @@
+[
+  {
+    "id": "max-file-length",
+    "severity": "error",
+    "description": "Flag files that exceed 500 lines to encourage modularity",
+    "pattern": "",
+    "check": "fileLength",
+    "threshold": 500,
+    "message": "File exceeds {{threshold}} lines ({{actual}} lines). Consider splitting into smaller modules."
+  },
+  {
+    "id": "no-any-type",
+    "severity": "warning",
+    "description": "Discourage usage of TypeScript `any` type for type safety",
+    "pattern": ":\\s*any\\b|<any>|as\\s+any\\b",
+    "check": "regex",
+    "message": "Avoid using `any` type. Use a specific type or `unknown` instead."
+  },
+  {
+    "id": "prefer-named-export",
+    "severity": "info",
+    "description": "Suggest using named exports for better tree-shaking and discoverability",
+    "pattern": "export\\s+default\\s+",
+    "check": "regex",
+    "message": "Consider using a named export instead of a default export for better tree-shaking and IDE support."
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "name": "ai-code-review-bot",
+  "version": "0.1.0",
+  "description": "LLM-powered automated code review bot for GitHub PRs",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "ai-code-review-bot": "./dist/index.js"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "code-review",
+    "ai",
+    "llm",
+    "github",
+    "pull-request",
+    "automation",
+    "openai",
+    "anthropic"
+  ],
+  "author": "Joonhe",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joonhe-dev/ai-code-review-bot"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.30.0",
+    "@hono/node-server": "^2.0.4",
+    "@octokit/webhooks": "^13.3.0",
+    "dotenv": "^16.4.5",
+    "hono": "^4.4.0",
+    "openai": "^4.52.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsup": "^8.1.0",
+    "tsx": "^4.16.0",
+    "typescript": "^5.5.0",
+    "vitest": "^2.0.0"
+  }
+}
